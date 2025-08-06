@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9576DAFD-0ADD-41A8-9897-C72F150AF6BB}" version="15.0">
+	<children>
+		<child name="Test1" key="{3EFADEA5-A2E8-4B4C-9B7F-31A5404AB749}" path="Test1.tcKDTest" />
+	</children>
+</Root>
